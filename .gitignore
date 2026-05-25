@@ -1,0 +1,16 @@
+# Environments
+my_venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Node/React
+node_modules/
+dist/
+.env
+
+# Mac specific
+.DS_Store
