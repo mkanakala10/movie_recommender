@@ -4,8 +4,6 @@ import MovieCard from './MovieCard';
 interface Movie {
   id: number;
   title: string;
-  poster_path: string;
-  overview: string;
 }
 
 interface RecommendationListProps {
